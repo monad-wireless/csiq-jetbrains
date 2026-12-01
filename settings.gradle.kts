@@ -15,7 +15,7 @@ plugins {
     // downloaded. A JetBrains Runtime from an installed IDE qualifies: it ships
     // a full javac.
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-    id("org.jetbrains.intellij.platform.settings") version "2.19.0"
+    id("org.jetbrains.intellij.platform.settings") version "2.20.1"
 }
 
 dependencyResolutionManagement {
