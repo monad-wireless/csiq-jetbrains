@@ -1,5 +1,5 @@
 <idea-plugin>
-    <id>io.monadcount.csiq</id>
+    <id>dev.dubec.monad.csiq</id>
     <vendor email="jdubec@culturepulse.ai" url="https://github.com/monad-wireless/csiq-jetbrains">MonadCount</vendor>
 
     <description><![CDATA[
@@ -52,7 +52,7 @@
              container that arrived wrapped in a codec. -->
         <fileType
             name="CSIQ"
-            implementationClass="io.monadcount.csiq.ide.CsiqFileType"
+            implementationClass="dev.dubec.monad.csiq.ide.CsiqFileType"
             fieldName="INSTANCE"
             extensions="csiq"
             fileNames="capture.raw"
@@ -61,22 +61,22 @@
         <!-- order="first" so that a generic binary viewer from another plugin,
              such as Big Data File Viewer, does not claim a capture first. -->
         <fileEditorProvider
-            implementation="io.monadcount.csiq.ide.CsiqEditorProvider"
+            implementation="dev.dubec.monad.csiq.ide.CsiqEditorProvider"
             order="first"/>
 
-        <applicationService serviceImplementation="io.monadcount.csiq.ide.CsiqSettings"/>
+        <applicationService serviceImplementation="dev.dubec.monad.csiq.ide.CsiqSettings"/>
 
         <applicationConfigurable
             parentId="tools"
-            instance="io.monadcount.csiq.ide.CsiqConfigurable"
-            id="io.monadcount.csiq.settings"
+            instance="dev.dubec.monad.csiq.ide.CsiqConfigurable"
+            id="dev.dubec.monad.csiq.settings"
             displayName="CSI Captures"/>
     </extensions>
 
     <actions>
         <action
-            id="io.monadcount.csiq.OpenCapture"
-            class="io.monadcount.csiq.ide.OpenCaptureAction"
+            id="dev.dubec.monad.csiq.OpenCapture"
+            class="dev.dubec.monad.csiq.ide.OpenCaptureAction"
             text="Open CSI Capture..."
             description="Open a .csiq, .csiq.zst or capture.raw file, local or remote">
             <add-to-group group-id="FileOpenGroup" anchor="last"/>

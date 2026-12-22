@@ -136,7 +136,7 @@ tasks {
     register<Jar>("formatJar") {
         archiveBaseName = "csiq-format"
         from(sourceSets.main.get().output) {
-            include("io/monadcount/csiq/format/**")
+            include("dev/dubec/monad/csiq/format/**")
         }
     }
 }
