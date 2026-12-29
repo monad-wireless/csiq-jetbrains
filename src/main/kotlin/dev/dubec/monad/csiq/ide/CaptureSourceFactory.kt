@@ -73,7 +73,7 @@ object CaptureSourceFactory {
     private val KNOWN_SIBLINGS = listOf(
         "capture.csiq", "capture.csiq.zst", "capture.raw", "metadata.json",
         "ble_rssi.parquet", "ble_scan.jsonl",
-        "time_transfer.parquet", "time_transfer.jsonl",
+        "time_transfer.parquet", "time_transfer.jsonl", "time_transfer.jsonl.zst",
         "frame_census.jsonl", "airtime.jsonl", "bfi.bin",
         "sensing.csv", "sensing-labels.csv", "link-rates.jsonl",
         "markers.jsonl",
